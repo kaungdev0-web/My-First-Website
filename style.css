@@ -1,0 +1,141 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-image: url('Kaungdev.jfif');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+.navbar{
+    display: flex;
+    align-items: center;
+    gap: 100px;
+    list-style: none;
+    margin-top: 20px;
+}
+
+.logo{
+    color: red;
+    margin-left: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+ul{
+    width: 120%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    justify-content: space-around;
+    gap: 2px;
+    align-items: center;
+    list-style: none;
+    padding-right: 50px;
+    margin-left: 10px;
+}
+
+ul li a{
+    text-decoration: none;
+    margin-top: 20px;
+    color: white;
+    font-weight: bolder;
+    font-style: initial;
+    font-size: 20px;
+    background-color: red;
+    padding-left: 5px;
+    padding-right: 5px;
+    border: 4px solid black;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+}
+
+ul li a:hover{
+    background-color: blue;
+    color: white;
+    font-weight: bolder;
+}
+
+.content{
+    display: flex;
+    justify-content: flex-start;
+    flex-direction: column;
+    align-items: self-start;
+    margin-top: 60px;
+    color: red;
+    font-weight: bolder;
+    margin-left: 20px;
+}
+
+h1{
+    color: orangered;
+    font-weight: bolder;
+}
+.hobby{
+    display: inline-block;
+    font-size: 20px;
+    margin-top: 5px;
+    color: black;
+    font-weight: bolder;
+    background-color: blueviolet;
+    margin-left: 20px;
+}
+
+.container{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 10px;
+}
+.search{
+    font-size: 13px;
+    color: violet;
+    margin-left: 0;
+    font-weight: bolder;
+    border: 5px solid green;
+    border-radius: 6px;
+    background-color: cornflowerblue;
+    padding-left: 5px;
+}
+
+.btn{
+    font-size: 13px;
+    color: blue;
+    margin-left: 0;
+    font-weight: bolder;
+    border: 5px solid green;
+    border-radius: 6px;
+    background-color: red;
+    padding-right: 5px;
+
+}
+
+.btn:active{
+    background-color: black;
+}
+
+.btt{
+    margin-top: 20px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    border: 3px solid black;
+    background-color: orange;
+    border-radius: 5px;
+}
+
+.ton{
+    margin-top: 20px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    border: 3px solid black;
+    background-color: orange;
+    border-radius: 5px;
+    margin-left: 20px;
+}
